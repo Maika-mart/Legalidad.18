@@ -1,0 +1,2925 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1E0F08" />
+  <title>Mis 18 — Maika ✨</title>
+  <meta name="description" content="Estás invitada a festejar los 18 años de Maika. Confirmá tu asistencia y sumate a una noche inolvidable." />
+
+  <!-- Google Fonts: Bodoni Moda (High-Contrast Editorial Serif), Pinyon Script (Fine Calligraphic Script), Cormorant Garamond (Legible Serif Body) & Great Vibes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       1. VARIABLES & DESIGN TOKENS (DEEP ESPRESSO NOCTURNAL EDITORIAL)
+    ===================================================================== */
+    :root {
+      /* Deep Bitter Espresso / Dark Roast Palette */
+      --bg-void: #170B05;
+      --bg-espresso: #1E0F08;
+      --bg-espresso-warm: #24120A;
+      --bg-card: #28140B;
+      --bg-card-elevated: #2F180D;
+      --bg-chocolate-satin: #4A2414;
+
+      /* Soft Champagne / Muted Gold Hairlines & Details */
+      --champagne: #DFC2A0;
+      --champagne-muted: #C8A988;
+      --champagne-soft: rgba(200, 169, 136, 0.42);
+      --champagne-faint: rgba(200, 169, 136, 0.2);
+
+      /* Warm Cream Serif Typography */
+      --cream: #F2E2CE;
+      --cream-soft: #EAD5BC;
+      --cream-muted: #CBB092;
+
+      /* Preserved Ticket Palette (Boarding Pass Structure & Design Intact) */
+      --ticket-bg-dark: #2A160E;
+      --ticket-espresso: #3B1E12;
+      --ticket-mocha: #5C3422;
+      --ticket-cream-light: #F6ECDF;
+      --ticket-gold: #D4AF37;
+      --ticket-gold-bright: #E7C978;
+      --ticket-gold-antique: #C5A059;
+      --ticket-gold-deep: #967335;
+      --ticket-ink-dark: #2B160D;
+      --ticket-ink-mocha: #543222;
+      --ticket-ink-muted: #7B5847;
+
+      /* Editorial Typography ("Thirty flirty & thriving" Contrast) */
+      --font-editorial: 'Bodoni Moda', 'Cormorant Garamond', Georgia, serif;
+      --font-script: 'Pinyon Script', 'Great Vibes', cursive;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+
+      /* Geometry & Shadows */
+      --radius-editorial: 3px;
+      --radius-ticket-lg: 22px;
+      --shadow-nocturnal: 0 26px 64px rgba(7, 3, 1, 0.72), 0 6px 20px rgba(7, 3, 1, 0.48);
+      --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* =====================================================================
+       2. RESET & BASE
+    ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 17px;
+      background-color: var(--bg-espresso);
+      color: var(--cream);
+      line-height: 1.62;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+      /* Deep Nocturnal Espresso Canvas */
+      background-image:
+        radial-gradient(ellipse 85% 42% at 50% 0%, rgba(74, 37, 20, 0.42) 0%, transparent 68%),
+        radial-gradient(ellipse 65% 45% at 10% 40%, rgba(200, 169, 136, 0.045) 0%, transparent 62%),
+        radial-gradient(ellipse 65% 45% at 90% 74%, rgba(62, 30, 16, 0.38) 0%, transparent 68%),
+        linear-gradient(180deg, #1A0C06 0%, #1E0F08 35%, #24120A 70%, #180B05 100%);
+      background-attachment: fixed;
+    }
+
+    /* Fine velvet/editorial grain */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.045;
+      background-image: radial-gradient(rgba(242, 226, 206, 0.7) 0.55px, transparent 0.55px);
+      background-size: 15px 15px;
+    }
+
+    /* Subtle ambient champagne dust canvas */
+    #goldDustCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.45;
+    }
+
+    /* Fine Champagne Outer Page Frame */
+    .page-frame-lines {
+      position: fixed;
+      inset: 10px;
+      border: 1px solid rgba(200, 169, 136, 0.22);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Hidden SVG sprite container (keeps gradients active across all browsers) */
+    .svg-defs-sprite {
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    main {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 36px 20px 76px;
+    }
+
+    /* =====================================================================
+       3. DECORATIVE SATIN BOWS & ESPRESSO MARTINI CORNER ACCENTS
+    ===================================================================== */
+    .satin-bow {
+      display: block;
+      margin: 0 auto;
+      filter: drop-shadow(0 8px 18px rgba(5, 2, 0, 0.7));
+      pointer-events: none;
+    }
+
+    .satin-bow-hero {
+      width: 96px;
+      height: 62px;
+    }
+
+    .satin-bow-divider {
+      width: 68px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .satin-bow-corner {
+      position: absolute;
+      width: 58px;
+      height: 38px;
+      pointer-events: none;
+      z-index: 3;
+      filter: drop-shadow(0 6px 14px rgba(5, 2, 0, 0.65));
+    }
+
+    .satin-bow-corner.top-left {
+      top: -15px;
+      left: -10px;
+      transform: rotate(-16deg);
+    }
+
+    .satin-bow-corner.top-right {
+      top: -15px;
+      right: -10px;
+      transform: rotate(16deg);
+    }
+
+    /* Ambient Espresso Martini Glasses in Hero Corners (Responsive, Non-Overlapping) */
+    .hero-corner-martini {
+      position: absolute;
+      top: 14px;
+      width: 54px;
+      height: 82px;
+      opacity: 0.72;
+      pointer-events: none;
+      z-index: 1;
+      filter: drop-shadow(0 10px 20px rgba(4, 1, 0, 0.65));
+    }
+
+    .hero-corner-martini.left {
+      left: 0;
+      transform: rotate(-11deg);
+    }
+
+    .hero-corner-martini.right {
+      right: 0;
+      transform: scaleX(-1) rotate(-11deg);
+    }
+
+    /* Subtle Martini Accent in Card Corner */
+    .card-corner-martini {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      width: 42px;
+      height: 64px;
+      opacity: 0.34;
+      pointer-events: none;
+      z-index: 0;
+      transform: rotate(10deg);
+    }
+
+    .card-corner-martini.left-side {
+      right: auto;
+      left: 12px;
+      transform: scaleX(-1) rotate(10deg);
+    }
+
+    /* =====================================================================
+       4. EDITORIAL TYPOGRAPHY & SEPARATORS ("THIRTY flirty & thriving")
+    ===================================================================== */
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: var(--champagne-muted);
+    }
+
+    .section-block {
+      margin-top: 48px;
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.8s var(--transition-smooth), transform 0.8s var(--transition-smooth);
+    }
+
+    .section-block.reveal-pending {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .section-block.reveal-pending.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    /* Tall High-Contrast Condensed Editorial Serif Title */
+    .section-title {
+      font-family: var(--font-editorial);
+      font-optical-sizing: auto;
+      font-size: clamp(1.75rem, 6vw, 2.55rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: var(--cream);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-top: 6px;
+      transform: scaleY(1.06);
+      transform-origin: center;
+    }
+
+    /* Delicate Flowing Calligraphic Script Accent */
+    .section-script-accent {
+      display: block;
+      font-family: var(--font-script);
+      font-size: clamp(2.15rem, 7.5vw, 2.9rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: var(--champagne);
+      margin-top: -6px;
+      letter-spacing: 0.01em;
+    }
+
+    .section-subtitle {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-style: italic;
+      color: var(--cream-muted);
+      margin-top: 8px;
+      max-width: 460px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Editorial Vertical-Divider Date / Hour Strip */
+    .editorial-meta-strip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin: 18px auto 28px;
+      padding: 10px 0;
+      border-top: 1px solid rgba(200, 169, 136, 0.5);
+      border-bottom: 1px solid rgba(200, 169, 136, 0.5);
+    }
+
+    .editorial-meta-item {
+      padding: 0 16px;
+      font-family: var(--font-editorial);
+      font-size: clamp(0.9rem, 3.2vw, 1.08rem);
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--cream);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .editorial-meta-item + .editorial-meta-item {
+      border-left: 1px solid var(--champagne-muted);
+    }
+
+    /* Minimalist Champagne Heart / Satin Bow Dividers */
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin: 42px auto 8px;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .ornament-divider::before,
+    .ornament-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--champagne-muted), transparent);
+    }
+
+    .heart-ornament {
+      width: 13px;
+      height: 13px;
+      fill: var(--champagne);
+      flex-shrink: 0;
+    }
+
+    /* Shared Deep Espresso Editorial Cards */
+    .editorial-card {
+      background: linear-gradient(165deg, rgba(40, 20, 11, 0.96) 0%, rgba(30, 15, 8, 0.98) 100%);
+      border: 1px solid rgba(200, 169, 136, 0.52);
+      border-radius: var(--radius-editorial);
+      padding: 34px 22px;
+      box-shadow: var(--shadow-nocturnal);
+      position: relative;
+    }
+
+    .editorial-card::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(200, 169, 136, 0.18);
+      border-radius: 1px;
+      pointer-events: none;
+    }
+
+    .editorial-card-alt {
+      background: linear-gradient(165deg, rgba(47, 24, 13, 0.95) 0%, rgba(33, 16, 9, 0.98) 100%);
+      border: 1px solid rgba(223, 194, 160, 0.55);
+      border-radius: var(--radius-editorial);
+      padding: 34px 22px;
+      box-shadow: var(--shadow-nocturnal);
+      position: relative;
+    }
+
+    .editorial-card-alt::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(200, 169, 136, 0.22);
+      border-radius: 1px;
+      pointer-events: none;
+    }
+
+    /* =====================================================================
+       5. SECTION A: PORTADA (INTACT LAYOUT, NEW TYPOGRAPHY) & BOARDING PASS
+    ===================================================================== */
+    .hero {
+      position: relative;
+      text-align: center;
+      padding-top: 8px;
+      animation: heroFadeIn 1s var(--transition-smooth) both;
+    }
+
+    @keyframes heroFadeIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-top-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .hero-top-ornament::before,
+    .hero-top-ornament::after {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--champagne-muted));
+    }
+
+    .hero-top-ornament::after {
+      background: linear-gradient(90deg, var(--champagne-muted), transparent);
+    }
+
+    .hero-top-label {
+      font-family: var(--font-serif);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.36em;
+      text-transform: uppercase;
+      color: var(--champagne-muted);
+      margin-bottom: 12px;
+    }
+
+    /* Opening Lockup: Tall Condensed Editorial Serif + Fine Calligraphic Script */
+    .hero-lockup {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 6px;
+      z-index: 2;
+    }
+
+    .hero-mis18 {
+      font-family: var(--font-editorial);
+      font-optical-sizing: auto;
+      font-size: clamp(3.35rem, 13.5vw, 5.4rem);
+      font-weight: 400;
+      line-height: 0.92;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cream);
+      padding-left: 0.14em;
+      transform: scaleY(1.1);
+      transform-origin: center;
+    }
+
+    .hero-name {
+      font-family: var(--font-script);
+      font-size: clamp(4.1rem, 16vw, 6.2rem);
+      font-weight: 400;
+      line-height: 0.98;
+      color: var(--champagne);
+      margin-top: -4px;
+      position: relative;
+      z-index: 2;
+      text-shadow: 0 6px 24px rgba(10, 4, 1, 0.75);
+    }
+
+    .hero-tagline {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.18rem;
+      color: var(--cream-soft);
+      margin-top: 6px;
+      opacity: 0.92;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* =====================================================================
+       BOARDING PASS / TICKET
+       (STRUCTURE & DESIGN PRESERVED EXACTLY; ONLY TYPOGRAPHY UPDATED)
+    ===================================================================== */
+    .ticket-wrapper {
+      position: relative;
+      margin: 4px auto 0;
+      max-width: 560px;
+      z-index: 2;
+    }
+
+    .ticket {
+      position: relative;
+      background:
+        radial-gradient(circle at 100% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 0% 100%, rgba(197, 160, 89, 0.15) 0%, transparent 45%),
+        linear-gradient(160deg, #F6ECDF 0%, #EFE0CC 52%, #E5D1B8 100%);
+      color: var(--ticket-ink-dark);
+      border-radius: var(--radius-ticket-lg);
+      border: 1.5px solid var(--ticket-gold-antique);
+      box-shadow: var(--shadow-nocturnal), inset 0 0 0 1px rgba(255, 252, 245, 0.65);
+      overflow: hidden;
+      text-align: left;
+    }
+
+    .ticket::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 15px;
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .ticket-header {
+      background: linear-gradient(135deg, #2D170E 0%, #462416 55%, #2B150C 100%);
+      color: var(--ticket-cream-light);
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1.5px solid var(--ticket-gold);
+      position: relative;
+      z-index: 1;
+    }
+
+    .ticket-header-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ticket-brand {
+      font-family: var(--font-serif);
+      font-size: 0.72rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--ticket-gold-bright);
+      font-weight: 600;
+    }
+
+    .ticket-title-small {
+      font-family: var(--font-editorial);
+      font-size: 1.28rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--ticket-cream-light);
+    }
+
+    .ticket-vip-stamp {
+      font-family: var(--font-serif);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(231, 201, 120, 0.65);
+      color: var(--ticket-gold-bright);
+      background: rgba(212, 175, 55, 0.1);
+      white-space: nowrap;
+    }
+
+    .ticket-body {
+      padding: 24px 24px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .ticket-route {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid rgba(92, 52, 34, 0.18);
+    }
+
+    .route-code {
+      font-family: var(--font-editorial);
+      font-size: clamp(1.72rem, 6vw, 2.25rem);
+      font-weight: 500;
+      line-height: 1;
+      color: var(--ticket-espresso);
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+    }
+
+    .route-line {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--ticket-gold-deep);
+    }
+
+    .route-line::before,
+    .route-line::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      border-top: 1.5px dashed rgba(150, 115, 53, 0.6);
+    }
+
+    .ticket-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .ticket-field {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .ticket-field.full-width {
+      grid-column: 1 / -1;
+      padding-top: 6px;
+      border-top: 1px solid rgba(92, 52, 34, 0.12);
+    }
+
+    .ticket-label {
+      font-family: var(--font-serif);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ticket-gold-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .ticket-value {
+      font-family: var(--font-editorial);
+      font-size: 1.22rem;
+      font-weight: 600;
+      color: var(--ticket-ink-dark);
+      line-height: 1.24;
+    }
+
+    .maps-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 7px;
+      font-family: var(--font-serif);
+      font-size: 0.88rem;
+      font-weight: 600;
+      font-style: italic;
+      color: var(--ticket-mocha);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(92, 52, 34, 0.4);
+      padding-bottom: 1px;
+      width: fit-content;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .maps-link:hover {
+      color: var(--ticket-gold-deep);
+      border-color: var(--ticket-gold-deep);
+    }
+
+    .ticket-perforation {
+      position: relative;
+      height: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 3;
+    }
+
+    .ticket-perforation::before,
+    .ticket-perforation::after {
+      content: "";
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--bg-espresso);
+      border: 1.5px solid var(--ticket-gold-antique);
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .ticket-perforation::before {
+      left: -13px;
+    }
+
+    .ticket-perforation::after {
+      right: -13px;
+    }
+
+    .ticket-dash-line {
+      width: calc(100% - 40px);
+      border-top: 1.5px dashed rgba(150, 115, 53, 0.55);
+    }
+
+    .ticket-stub {
+      padding: 12px 24px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stub-meta {
+      font-family: var(--font-serif);
+      font-size: 0.88rem;
+      font-style: italic;
+      color: var(--ticket-ink-mocha);
+    }
+
+    .stub-meta strong {
+      display: block;
+      font-family: var(--font-editorial);
+      font-style: normal;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ticket-ink-dark);
+      letter-spacing: 0.08em;
+    }
+
+    .barcode {
+      display: flex;
+      align-items: stretch;
+      gap: 2px;
+      height: 36px;
+      opacity: 0.75;
+    }
+
+    .barcode span {
+      display: block;
+      background: var(--ticket-espresso);
+      border-radius: 1px;
+    }
+
+    /* =====================================================================
+       6. SECTION B: LIVE COUNTDOWN
+    ===================================================================== */
+    .countdown-card {
+      text-align: center;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 22px;
+      padding: 16px 0;
+      border-top: 1px solid rgba(200, 169, 136, 0.38);
+      border-bottom: 1px solid rgba(200, 169, 136, 0.38);
+      position: relative;
+      z-index: 1;
+    }
+
+    .countdown-item {
+      padding: 6px 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-width: 0;
+      position: relative;
+    }
+
+    .countdown-item + .countdown-item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 14%;
+      height: 72%;
+      width: 1px;
+      background: linear-gradient(180deg, transparent, var(--champagne-muted), transparent);
+      opacity: 0.75;
+    }
+
+    .countdown-num {
+      font-family: var(--font-editorial);
+      font-size: clamp(1.9rem, 7vw, 3rem);
+      font-weight: 400;
+      line-height: 1;
+      color: var(--cream);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .countdown-label {
+      font-family: var(--font-serif);
+      font-size: 0.64rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--champagne-muted);
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    .countdown-done-msg {
+      display: none;
+      margin-top: 18px;
+      font-family: var(--font-script);
+      font-size: 2rem;
+      color: var(--champagne);
+    }
+
+    /* =====================================================================
+       7. SECTION C: INTERACTIVE ESCAPE BUTTON
+    ===================================================================== */
+    .rsvp-tease-card {
+      text-align: center;
+    }
+
+    .rsvp-tease-sub {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
+      color: var(--cream-muted);
+      margin-top: 8px;
+    }
+
+    .escape-arena {
+      position: relative;
+      z-index: 1;
+      margin-top: 24px;
+      min-height: 174px;
+      width: 100%;
+      border-radius: var(--radius-editorial);
+      background: rgba(23, 11, 5, 0.55);
+      border: 1px solid rgba(200, 169, 136, 0.34);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 20px 14px;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+
+    .btn-primary-yes {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 32px;
+      border-radius: var(--radius-editorial);
+      border: 1px solid var(--cream);
+      background: var(--cream);
+      color: var(--bg-void);
+      font-family: var(--font-editorial);
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(7, 3, 1, 0.5);
+      transition: transform 0.25s var(--transition-smooth), background-color 0.22s ease, border-color 0.22s ease;
+      text-decoration: none;
+    }
+
+    .btn-primary-yes:hover {
+      transform: translateY(-2px);
+      background: var(--champagne);
+      border-color: var(--champagne);
+    }
+
+    .btn-escape-no {
+      position: relative;
+      z-index: 3;
+      padding: 10px 22px;
+      border-radius: var(--radius-editorial);
+      border: 1px solid rgba(200, 169, 136, 0.6);
+      background: rgba(40, 20, 11, 0.95);
+      color: var(--cream-soft);
+      font-family: var(--font-serif);
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      box-shadow: 0 6px 16px rgba(7, 3, 1, 0.45);
+      transition: left 0.24s var(--transition-smooth), top 0.24s var(--transition-smooth), transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-escape-no.is-escaping {
+      position: absolute;
+      margin: 0;
+    }
+
+    .escape-status {
+      min-height: 24px;
+      margin-top: 14px;
+      font-family: var(--font-serif);
+      font-size: 1.04rem;
+      font-style: italic;
+      color: var(--champagne);
+    }
+
+    /* =====================================================================
+       8. SECTION D: REQUISITOS PARA VENIR...
+    ===================================================================== */
+    .req-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      z-index: 1;
+    }
+
+    .req-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 16px 6px;
+      border-bottom: 1px solid rgba(200, 169, 136, 0.22);
+      transition: transform 0.25s ease;
+    }
+
+    .req-item:first-child {
+      padding-top: 4px;
+    }
+
+    .req-item:last-child {
+      border-bottom: none;
+      padding-bottom: 4px;
+    }
+
+    .req-item:hover {
+      transform: translateX(4px);
+    }
+
+    .req-num {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border: 1px solid var(--champagne-muted);
+      color: var(--champagne);
+      font-family: var(--font-editorial);
+      font-size: 1.15rem;
+      font-weight: 400;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .req-text {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      color: var(--cream);
+      padding-top: 2px;
+      line-height: 1.48;
+    }
+
+    .req-text strong {
+      color: var(--champagne);
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       9. SECTION E: CLÁUSULAS, REQUISITOS VALORADOS & DECLARACIÓN OFICIAL
+    ===================================================================== */
+    .contract-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .clause-group + .clause-group {
+      margin-top: 28px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(200, 169, 136, 0.28);
+    }
+
+    .clause-heading {
+      font-family: var(--font-editorial);
+      font-size: 1.16rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .clause-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .clause-list li {
+      position: relative;
+      padding-left: 22px;
+      font-family: var(--font-serif);
+      font-size: 1.14rem;
+      color: var(--cream-soft);
+      line-height: 1.5;
+    }
+
+    .clause-list li::before {
+      content: "♡";
+      position: absolute;
+      left: 0;
+      top: 1px;
+      font-size: 0.85rem;
+      color: var(--champagne-muted);
+    }
+
+    /* Official Declaration Box */
+    .declaration-box {
+      margin-top: 30px;
+      padding: 28px 20px;
+      background: rgba(23, 11, 5, 0.52);
+      border: 1px solid rgba(200, 169, 136, 0.6);
+      text-align: center;
+      position: relative;
+    }
+
+    .declaration-title {
+      font-family: var(--font-editorial);
+      font-size: clamp(1.1rem, 4vw, 1.34rem);
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--cream);
+      line-height: 1.35;
+    }
+
+    .declaration-copy {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.18rem;
+      color: var(--cream-soft);
+      margin: 14px auto 18px;
+      max-width: 460px;
+      line-height: 1.5;
+    }
+
+    .fun-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      border: 1px solid var(--champagne-muted);
+      background: rgba(200, 169, 136, 0.1);
+      color: var(--cream);
+      font-family: var(--font-serif);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .signature-wrap {
+      margin-top: 26px;
+      text-align: left;
+      max-width: 420px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .signature-label {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--champagne-muted);
+      margin-bottom: 6px;
+    }
+
+    .signature-input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--champagne-muted);
+      padding: 8px 6px 4px;
+      font-family: var(--font-script);
+      font-size: 2.55rem;
+      color: var(--cream);
+      text-align: center;
+      outline: none;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .signature-input::placeholder {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-style: italic;
+      color: rgba(203, 176, 146, 0.52);
+    }
+
+    .signature-input:focus {
+      border-bottom-color: var(--cream);
+      background: rgba(200, 169, 136, 0.08);
+    }
+
+    .signature-input.has-error {
+      border-bottom-color: #F97066;
+      background: rgba(249, 112, 102, 0.12);
+    }
+
+    .signature-hint {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--cream-muted);
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    /* =====================================================================
+       10. SECTION F: RSVP FORM (CONNECTED TO WHATSAPP)
+    ===================================================================== */
+    .rsvp-form {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-label {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 500;
+      color: var(--cream);
+      line-height: 1.28;
+    }
+
+    .form-label .q-num {
+      font-family: var(--font-editorial);
+      color: var(--champagne);
+      margin-right: 4px;
+    }
+
+    .form-helper {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      font-style: italic;
+      color: var(--cream-muted);
+      margin-top: -4px;
+    }
+
+    .text-input,
+    .text-area {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: var(--radius-editorial);
+      border: 1px solid rgba(200, 169, 136, 0.42);
+      background: rgba(23, 11, 5, 0.62);
+      color: var(--cream);
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 1.08rem;
+      outline: none;
+      transition: border-color 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .text-area {
+      min-height: 112px;
+      resize: vertical;
+      line-height: 1.52;
+    }
+
+    .text-input::placeholder,
+    .text-area::placeholder {
+      color: rgba(203, 176, 146, 0.5);
+      font-style: italic;
+    }
+
+    .text-input:focus,
+    .text-area:focus {
+      border-color: var(--cream);
+      background: rgba(23, 11, 5, 0.85);
+      box-shadow: 0 0 0 3px rgba(200, 169, 136, 0.14);
+    }
+
+    .text-input.has-error,
+    .text-area.has-error {
+      border-color: #F97066;
+      box-shadow: 0 0 0 3px rgba(249, 112, 102, 0.2);
+    }
+
+    /* Selectable Option Cards (Radio buttons) */
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .option-card {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 15px;
+      border-radius: var(--radius-editorial);
+      border: 1px solid rgba(200, 169, 136, 0.3);
+      background: rgba(23, 11, 5, 0.45);
+      cursor: pointer;
+      transition: border-color 0.22s ease, background-color 0.22s ease;
+    }
+
+    .option-card:hover {
+      border-color: rgba(223, 194, 160, 0.7);
+      background: rgba(200, 169, 136, 0.08);
+    }
+
+    .option-card input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .option-radio-ui {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1px solid var(--champagne-muted);
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .option-radio-ui::after {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--cream);
+      transform: scale(0);
+      transition: transform 0.2s var(--transition-smooth);
+    }
+
+    .option-text {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--cream-soft);
+      line-height: 1.42;
+    }
+
+    .option-card:has(input:checked),
+    .option-card.is-selected {
+      border-color: var(--cream);
+      background: rgba(200, 169, 136, 0.15);
+    }
+
+    .option-card:has(input:checked) .option-radio-ui,
+    .option-card.is-selected .option-radio-ui {
+      border-color: var(--cream);
+    }
+
+    .option-card:has(input:checked) .option-radio-ui::after,
+    .option-card.is-selected .option-radio-ui::after {
+      transform: scale(1);
+    }
+
+    /* Manija Slider */
+    .manija-box {
+      padding: 20px 18px;
+      border-radius: var(--radius-editorial);
+      background: rgba(23, 11, 5, 0.5);
+      border: 1px solid rgba(200, 169, 136, 0.36);
+    }
+
+    .manija-score-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 10px;
+    }
+
+    .manija-badge {
+      font-family: var(--font-serif);
+      font-size: 2.15rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--cream);
+    }
+
+    .manija-subtitle-tag {
+      font-family: var(--font-serif);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--champagne-muted);
+    }
+
+    .manija-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--champagne-muted) 0%, var(--cream) 100%);
+      outline: none;
+      cursor: pointer;
+    }
+
+    .manija-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--cream);
+      border: 2px solid var(--bg-void);
+      box-shadow: 0 2px 10px rgba(7, 3, 1, 0.65);
+      cursor: pointer;
+      transition: transform 0.18s ease;
+    }
+
+    .manija-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+
+    .manija-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--cream);
+      border: 2px solid var(--bg-void);
+      box-shadow: 0 2px 10px rgba(7, 3, 1, 0.65);
+      cursor: pointer;
+    }
+
+    .manija-extremes {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 10px;
+      font-family: var(--font-serif);
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--cream-muted);
+    }
+
+    .manija-extremes span:last-child {
+      text-align: right;
+      font-style: normal;
+      color: var(--champagne);
+      font-weight: 600;
+    }
+
+    .manija-phrase {
+      margin-top: 14px;
+      padding: 10px 14px;
+      border: 1px solid rgba(200, 169, 136, 0.34);
+      background: rgba(200, 169, 136, 0.08);
+      text-align: center;
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--cream);
+      letter-spacing: 0.03em;
+    }
+
+    /* 3 Characters Inputs */
+    .characters-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .char-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .char-index {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--champagne-muted);
+      color: var(--champagne);
+      font-family: var(--font-editorial);
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Signature status pill inside RSVP */
+    .sig-sync-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 15px;
+      border: 1px dashed rgba(200, 169, 136, 0.45);
+      background: rgba(23, 11, 5, 0.42);
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      color: var(--cream-soft);
+    }
+
+    .sig-sync-banner.is-signed {
+      border-style: solid;
+      border-color: var(--champagne-muted);
+      background: rgba(200, 169, 136, 0.12);
+    }
+
+    .sig-sync-link {
+      color: var(--champagne);
+      font-family: var(--font-serif);
+      font-weight: 600;
+      text-decoration: underline;
+      white-space: nowrap;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-size: 0.95rem;
+    }
+
+    /* Validation feedback */
+    .form-feedback {
+      display: none;
+      padding: 13px 16px;
+      border-radius: var(--radius-editorial);
+      background: rgba(180, 35, 24, 0.28);
+      border: 1px solid rgba(249, 112, 102, 0.7);
+      color: #FFE4E1;
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      line-height: 1.45;
+    }
+
+    .form-feedback.is-visible {
+      display: block;
+    }
+
+    /* Editorial Action Buttons */
+    .btn-editorial-primary {
+      width: 100%;
+      padding: 15px 24px;
+      border-radius: var(--radius-editorial);
+      border: 1px solid var(--cream);
+      background: var(--cream);
+      color: var(--bg-void);
+      font-family: var(--font-editorial);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 12px 28px rgba(7, 3, 1, 0.55);
+      transition: transform 0.24s var(--transition-smooth), background-color 0.22s ease, border-color 0.22s ease;
+      text-decoration: none;
+    }
+
+    .btn-editorial-primary:hover {
+      transform: translateY(-2px);
+      background: var(--champagne);
+      border-color: var(--champagne);
+    }
+
+    .btn-editorial-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-editorial-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 28px;
+      border-radius: var(--radius-editorial);
+      border: 1px solid var(--champagne-muted);
+      background: transparent;
+      color: var(--cream);
+      font-family: var(--font-editorial);
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.24s var(--transition-smooth), background-color 0.22s ease, color 0.22s ease;
+    }
+
+    .btn-editorial-outline:hover {
+      transform: translateY(-2px);
+      background: var(--champagne);
+      border-color: var(--champagne);
+      color: var(--bg-void);
+    }
+
+    /* =====================================================================
+       11. SECTION G: SPOTIFY COLLABORATIVE PLAYLIST
+    ===================================================================== */
+    .spotify-card {
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .spotify-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .spotify-icon-wrap {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      border: 1px solid var(--champagne-muted);
+      background: rgba(23, 11, 5, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--champagne);
+    }
+
+    .spotify-desc {
+      font-family: var(--font-serif);
+      font-size: 1.14rem;
+      font-style: italic;
+      color: var(--cream-soft);
+      max-width: 420px;
+      margin: 10px auto 24px;
+    }
+
+    /* =====================================================================
+       12. SECTION H: BUZÓN DE IDEAS (SUGERENCIAS -> WHATSAPP)
+    ===================================================================== */
+    .ideas-card {
+      text-align: center;
+    }
+
+    .ideas-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .ideas-desc {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
+      color: var(--cream-soft);
+      max-width: 450px;
+      margin: 10px auto 22px;
+    }
+
+    .ideas-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      text-align: left;
+    }
+
+    /* =====================================================================
+       13. SECTION I: CLOSING ("¡TE ESPERO!")
+    ===================================================================== */
+    .closing-section {
+      text-align: center;
+      padding: 50px 14px 28px;
+      position: relative;
+    }
+
+    .closing-visual-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 6px;
+    }
+
+    .closing-martini {
+      width: 44px;
+      height: 68px;
+      opacity: 0.85;
+      filter: drop-shadow(0 8px 16px rgba(5, 2, 0, 0.65));
+    }
+
+    .closing-martini.left {
+      transform: rotate(-10deg);
+    }
+
+    .closing-martini.right {
+      transform: scaleX(-1) rotate(-10deg);
+    }
+
+    .closing-phrase {
+      font-family: var(--font-script);
+      font-size: clamp(4rem, 16.5vw, 6.2rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: var(--cream);
+      margin: 10px 0 12px;
+      text-shadow: 0 8px 26px rgba(6, 2, 0, 0.72);
+    }
+
+    .closing-sub {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--font-editorial);
+      font-size: 0.94rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--champagne);
+    }
+
+    .closing-sub span.v-sep {
+      display: inline-block;
+      width: 1px;
+      height: 14px;
+      background: var(--champagne-muted);
+    }
+
+    /* =====================================================================
+       14. RESPONSIVE REFINEMENTS
+    ===================================================================== */
+    @media (min-width: 560px) {
+      main {
+        padding: 48px 26px 90px;
+      }
+
+      .page-frame-lines {
+        inset: 18px;
+      }
+
+      .hero-corner-martini {
+        top: 12px;
+        width: 78px;
+        height: 118px;
+        opacity: 0.86;
+      }
+
+      .hero-corner-martini.left {
+        left: 6px;
+      }
+
+      .hero-corner-martini.right {
+        right: 6px;
+      }
+
+      .satin-bow-hero {
+        width: 114px;
+        height: 74px;
+      }
+
+      .satin-bow-corner {
+        width: 68px;
+        height: 44px;
+      }
+
+      .card-corner-martini {
+        width: 54px;
+        height: 82px;
+        opacity: 0.42;
+      }
+
+      .ticket-header {
+        padding: 16px 24px;
+      }
+
+      .ticket-body {
+        padding: 28px 30px 22px;
+      }
+
+      .ticket-stub {
+        padding: 14px 30px 22px;
+      }
+
+      .editorial-card,
+      .editorial-card-alt {
+        padding: 42px 36px;
+      }
+
+      .countdown-label {
+        font-size: 0.76rem;
+        letter-spacing: 0.22em;
+      }
+
+      .escape-arena {
+        min-height: 158px;
+        flex-direction: row;
+        gap: 20px;
+      }
+
+      .options-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .section-block {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      #goldDustCanvas {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Reusable Detailed Vector Illustrations: Chocolate Satin Ribbon Bow & Espresso Martini -->
+  <svg class="svg-defs-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <!-- Rich Chocolate Satin Ribbon Gradients -->
+      <linearGradient id="satinLoopLeft" x1="0%" y1="15%" x2="100%" y2="85%">
+        <stop offset="0%" stop-color="#35190D" />
+        <stop offset="32%" stop-color="#6B3A23" />
+        <stop offset="52%" stop-color="#8B5337" />
+        <stop offset="72%" stop-color="#512917" />
+        <stop offset="100%" stop-color="#281208" />
+      </linearGradient>
+      <linearGradient id="satinLoopRight" x1="100%" y1="15%" x2="0%" y2="85%">
+        <stop offset="0%" stop-color="#35190D" />
+        <stop offset="32%" stop-color="#6B3A23" />
+        <stop offset="52%" stop-color="#8B5337" />
+        <stop offset="72%" stop-color="#512917" />
+        <stop offset="100%" stop-color="#281208" />
+      </linearGradient>
+      <linearGradient id="satinInnerFold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1E0D06" />
+        <stop offset="60%" stop-color="#3C1E10" />
+        <stop offset="100%" stop-color="#261108" />
+      </linearGradient>
+      <linearGradient id="satinTail" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#4A2414" />
+        <stop offset="45%" stop-color="#7B462C" />
+        <stop offset="75%" stop-color="#492313" />
+        <stop offset="100%" stop-color="#291208" />
+      </linearGradient>
+      <radialGradient id="satinKnot" cx="40%" cy="32%" r="65%">
+        <stop offset="0%" stop-color="#9A6041" />
+        <stop offset="50%" stop-color="#5C2F1B" />
+        <stop offset="100%" stop-color="#271108" />
+      </radialGradient>
+
+      <!-- Espresso Martini Cocktail Gradients -->
+      <linearGradient id="martiniLiquid" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#5C2F19" />
+        <stop offset="38%" stop-color="#36180B" />
+        <stop offset="100%" stop-color="#1B0A04" />
+      </linearGradient>
+      <linearGradient id="martiniCrema" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#B9916B" />
+        <stop offset="35%" stop-color="#EAD2B5" />
+        <stop offset="68%" stop-color="#D8B690" />
+        <stop offset="100%" stop-color="#A67E58" />
+      </linearGradient>
+      <linearGradient id="glassStem" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#C8A988" stop-opacity="0.45" />
+        <stop offset="50%" stop-color="#F2E2CE" stop-opacity="0.9" />
+        <stop offset="100%" stop-color="#C8A988" stop-opacity="0.4" />
+      </linearGradient>
+
+      <!-- Symbol 1: Detailed Chocolate Satin Ribbon Bow -->
+      <symbol id="satinBow" viewBox="0 0 180 116">
+        <!-- Left ribbon tail -->
+        <path d="M84 48 C 72 68, 52 86, 36 108 L 52 103 L 57 112 C 69 90, 81 71, 90 52 Z" fill="url(#satinTail)" stroke="#C8A988" stroke-opacity="0.35" stroke-width="0.9" />
+        <!-- Right ribbon tail -->
+        <path d="M96 48 C 108 68, 128 86, 144 108 L 128 103 L 123 112 C 111 90, 99 71, 90 52 Z" fill="url(#satinTail)" stroke="#C8A988" stroke-opacity="0.35" stroke-width="0.9" />
+        <!-- Tail silk sheen lines -->
+        <path d="M80 62 C 70 76, 58 90, 48 103" stroke="#DFC2A0" stroke-opacity="0.32" stroke-width="1.2" fill="none" stroke-linecap="round" />
+        <path d="M100 62 C 110 76, 122 90, 132 103" stroke="#DFC2A0" stroke-opacity="0.32" stroke-width="1.2" fill="none" stroke-linecap="round" />
+
+        <!-- Left main satin loop -->
+        <path d="M86 42 C 66 12, 22 6, 14 30 C 8 49, 32 64, 58 56 C 72 52, 82 47, 86 44 Z" fill="url(#satinLoopLeft)" stroke="#C8A988" stroke-opacity="0.42" stroke-width="1" />
+        <!-- Left inner fold shadow -->
+        <path d="M82 43 C 62 28, 36 27, 30 37 C 27 43, 44 49, 80 45 Z" fill="url(#satinInnerFold)" opacity="0.82" />
+        <!-- Left silk specular highlight -->
+        <path d="M72 30 C 54 16, 28 16, 22 29" stroke="#F2E2CE" stroke-opacity="0.38" stroke-width="1.6" fill="none" stroke-linecap="round" />
+
+        <!-- Right main satin loop -->
+        <path d="M94 42 C 114 12, 158 6, 166 30 C 172 49, 148 64, 122 56 C 108 52, 98 47, 94 44 Z" fill="url(#satinLoopRight)" stroke="#C8A988" stroke-opacity="0.42" stroke-width="1" />
+        <!-- Right inner fold shadow -->
+        <path d="M98 43 C 118 28, 144 27, 150 37 C 153 43, 136 49, 100 45 Z" fill="url(#satinInnerFold)" opacity="0.82" />
+        <!-- Right silk specular highlight -->
+        <path d="M108 30 C 126 16, 152 16, 158 29" stroke="#F2E2CE" stroke-opacity="0.38" stroke-width="1.6" fill="none" stroke-linecap="round" />
+
+        <!-- Sculpted Center Satin Knot -->
+        <path d="M81 36 C 85 32, 95 32, 99 36 C 102 41, 101 50, 97 53 C 93 56, 87 56, 83 53 C 79 50, 78 41, 81 36 Z" fill="url(#satinKnot)" stroke="#DFC2A0" stroke-opacity="0.48" stroke-width="1" />
+        <path d="M85 38 C 88 36, 92 36, 95 38" stroke="#F2E2CE" stroke-opacity="0.42" stroke-width="1.2" fill="none" stroke-linecap="round" />
+      </symbol>
+
+      <!-- Symbol 2: Detailed Espresso Martini Glass -->
+      <symbol id="espressoMartini" viewBox="0 0 110 168">
+        <!-- Subtle champagne star sparkles -->
+        <path d="M87 10L88.8 14.5L93.5 16L88.8 17.5L87 22L85.2 17.5L80.5 16L85.2 14.5L87 10Z" fill="#DFC2A0" opacity="0.85" />
+        <circle cx="24" cy="18" r="1.4" fill="#F2E2CE" opacity="0.7" />
+
+        <!-- Espresso cocktail body inside glass -->
+        <path d="M22 44 L88 44 L55 88 Z" fill="url(#martiniLiquid)" />
+
+        <!-- Creamy Golden-Beige Espresso Crema Foam Top -->
+        <ellipse cx="55" cy="44" rx="33" ry="7.2" fill="url(#martiniCrema)" />
+        <ellipse cx="55" cy="43.5" rx="28" ry="4.5" fill="#F2E2CE" opacity="0.28" />
+
+        <!-- 3 Classic Roasted Coffee Beans on Foam -->
+        <g transform="translate(55, 43.5)">
+          <ellipse cx="-6" cy="-0.5" rx="3.8" ry="2.2" transform="rotate(-20 -6 -0.5)" fill="#2B1207" stroke="#6E3E26" stroke-width="0.6" />
+          <path d="M-8.5 0.2 C-6.5 -0.8 -4.5 -0.2 -3.5 -1.1" stroke="#C8A988" stroke-width="0.55" fill="none" opacity="0.75" />
+
+          <ellipse cx="5.8" cy="-0.6" rx="3.8" ry="2.2" transform="rotate(20 5.8 -0.6)" fill="#2B1207" stroke="#6E3E26" stroke-width="0.6" />
+          <path d="M3.4 -1.2 C5.4 -0.3 7.1 -0.8 8.2 0.2" stroke="#C8A988" stroke-width="0.55" fill="none" opacity="0.75" />
+
+          <ellipse cx="0" cy="2.6" rx="3.8" ry="2.2" fill="#230E05" stroke="#6E3E26" stroke-width="0.6" />
+          <path d="M-2.8 2.6 C-0.8 1.9 0.8 3.2 2.8 2.6" stroke="#C8A988" stroke-width="0.55" fill="none" opacity="0.75" />
+        </g>
+
+        <!-- Crystal Martini Bowl Outline & Specular Reflections -->
+        <path d="M13 33 L97 33 L55 91 Z" fill="none" stroke="#DFC2A0" stroke-width="1.35" stroke-linejoin="round" opacity="0.9" />
+        <ellipse cx="55" cy="33" rx="42" ry="7.8" fill="none" stroke="#F2E2CE" stroke-width="1.1" opacity="0.72" />
+        <!-- Glass diagonal sheen -->
+        <path d="M23 39 L48 76" stroke="#F2E2CE" stroke-width="1.5" stroke-linecap="round" opacity="0.28" />
+        <path d="M84 41 L64 70" stroke="#DFC2A0" stroke-width="0.9" stroke-linecap="round" opacity="0.22" />
+
+        <!-- Slender Crystal Stem -->
+        <rect x="53.6" y="90" width="2.8" height="58" rx="1.2" fill="url(#glassStem)" />
+
+        <!-- Delicate Satin Mini-Bow tied around the stem -->
+        <path d="M55 113 C48 108, 41 109, 41 114 C41 118, 48 118, 54 115 Z" fill="#5A2E1A" stroke="#C8A988" stroke-width="0.65" />
+        <path d="M55 113 C62 108, 69 109, 69 114 C69 118, 62 118, 56 115 Z" fill="#5A2E1A" stroke="#C8A988" stroke-width="0.65" />
+        <path d="M54 115 L47 126 M56 115 L63 126" stroke="#6E3B23" stroke-width="1.6" stroke-linecap="round" />
+        <circle cx="55" cy="114.5" r="2.2" fill="#7A452B" stroke="#DFC2A0" stroke-width="0.55" />
+
+        <!-- Crystal Base -->
+        <ellipse cx="55" cy="150" rx="26" ry="5.5" fill="rgba(223, 194, 160, 0.12)" stroke="#DFC2A0" stroke-width="1.2" opacity="0.88" />
+        <ellipse cx="55" cy="149.5" rx="18" ry="2.6" fill="none" stroke="#F2E2CE" stroke-width="0.7" opacity="0.45" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Ambient subtle champagne dust -->
+  <canvas id="goldDustCanvas" aria-hidden="true"></canvas>
+
+  <!-- Fine Champagne Outer Page Frame -->
+  <div class="page-frame-lines" aria-hidden="true"></div>
+
+  <main>
+    <!-- ===================================================================
+         A. PORTADA & TICKET / BOARDING PASS DIGITAL
+            (ESTRUCTURA Y DISEÑO DEL TICKET Y PRESENTACIÓN INICIAL INTACTOS)
+    =================================================================== -->
+    <section class="hero" id="portada">
+      <!-- Espresso Martini Glasses framing the top corners (non-overlapping) -->
+      <svg class="hero-corner-martini left" aria-hidden="true"><use href="#espressoMartini" /></svg>
+      <svg class="hero-corner-martini right" aria-hidden="true"><use href="#espressoMartini" /></svg>
+
+      <!-- Chocolate Satin Ribbon Bow -->
+      <div class="hero-top-ornament" aria-hidden="true">
+        <svg class="satin-bow satin-bow-hero"><use href="#satinBow" /></svg>
+      </div>
+
+      <p class="hero-top-label">Brown Birthday Vibes · Invitación</p>
+
+      <div class="hero-lockup">
+        <h1 class="hero-mis18">MIS 18</h1>
+        <p class="hero-name">Maika</p>
+      </div>
+
+      <p class="hero-tagline">Una noche para brindar, bailar y celebrar juntas</p>
+
+      <!-- Editorial Vertical-Divider Date / Hour Strip -->
+      <div class="editorial-meta-strip" aria-label="Fecha y horario del evento">
+        <span class="editorial-meta-item" id="metaMonth">ENE</span>
+        <span class="editorial-meta-item" id="metaDay">16</span>
+        <span class="editorial-meta-item" id="metaHour">21:00 HS</span>
+      </div>
+
+      <!-- Boarding Pass Ticket (Structure, Design & Exact Texts Preserved) -->
+      <div class="ticket-wrapper">
+        <article class="ticket" aria-label="Ticket digital de invitación a los 18 de Maika">
+          <div class="ticket-header">
+            <div class="ticket-header-left">
+              <span class="ticket-brand">Boarding Pass · Brown Edition</span>
+              <span class="ticket-title-small">PARTY NIGHT</span>
+            </div>
+            <span class="ticket-vip-stamp">VIP · 18 AÑOS</span>
+          </div>
+
+          <div class="ticket-body">
+            <div class="ticket-route">
+              <div>
+                <div class="route-code">MAIKA</div>
+              </div>
+              <div class="route-line" aria-hidden="true">
+                <!-- Minimalist Gold Heart -->
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#C5A059">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+              </div>
+              <div style="text-align: right;">
+                <div class="route-code">MIS 18</div>
+              </div>
+            </div>
+
+            <div class="ticket-grid">
+              <div class="ticket-field">
+                <span class="ticket-label">✦ Fecha</span>
+                <span class="ticket-value" id="ticketDateDisplay">Sábado 16 de Enero</span>
+              </div>
+              <div class="ticket-field">
+                <span class="ticket-label">✦ Hora</span>
+                <span class="ticket-value" id="ticketTimeDisplay">21:00 hrs</span>
+              </div>
+              <div class="ticket-field full-width">
+                <span class="ticket-label">✦ Dirección</span>
+                <span class="ticket-value" id="ticketAddressDisplay">Luis Dávila 763 (Llavallol)</span>
+                <a
+                  class="maps-link"
+                  href="https://www.google.com/maps/search/?api=1&query=Luis+D%C3%A1vila+763%2C+Llavallol"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Ver ubicación en Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ticket-perforation" aria-hidden="true">
+            <div class="ticket-dash-line"></div>
+          </div>
+
+          <div class="ticket-stub">
+            <div class="stub-meta">
+              <strong>PASE INDIVIDUAL · INTRANSFERIBLE</strong>
+              Presentar con la mejor onda y ganas de bailar
+            </div>
+            <div class="barcode" aria-hidden="true">
+              <span style="width:2px"></span>
+              <span style="width:1px"></span>
+              <span style="width:3px"></span>
+              <span style="width:1px"></span>
+              <span style="width:2px"></span>
+              <span style="width:4px"></span>
+              <span style="width:1px"></span>
+              <span style="width:2px"></span>
+              <span style="width:1px"></span>
+              <span style="width:3px"></span>
+              <span style="width:2px"></span>
+              <span style="width:1px"></span>
+              <span style="width:3px"></span>
+              <span style="width:1px"></span>
+              <span style="width:2px"></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         B. CUENTA REGRESIVA EN VIVO
+    =================================================================== -->
+    <section class="section-block" id="cuenta-regresiva" aria-label="Cuenta regresiva para la fiesta">
+      <div class="editorial-card countdown-card">
+        <svg class="satin-bow-corner top-right" aria-hidden="true"><use href="#satinBow" /></svg>
+        <span class="eyebrow">Falta cada vez menos</span>
+        <h2 class="section-title">Cuenta Regresiva</h2>
+        <span class="section-script-accent">save the night</span>
+
+        <div class="countdown-grid" id="countdownGrid">
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdDays">00</span>
+            <span class="countdown-label">Días</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdHours">00</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdMinutes">00</span>
+            <span class="countdown-label">Minutos</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cdSeconds">00</span>
+            <span class="countdown-label">Segundos</span>
+          </div>
+        </div>
+
+        <p class="countdown-done-msg" id="countdownDoneMsg">
+          ¡Llegó el gran día! Nos vemos a las 21:00 hrs
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         C. BOTÓN INTERACTIVO ("NO PUEDO IR" QUE SE ESCAPA)
+    =================================================================== -->
+    <section class="section-block" id="pregunta-asistencia">
+      <div class="editorial-card-alt rsvp-tease-card">
+        <svg class="satin-bow-corner top-left" aria-hidden="true"><use href="#satinBow" /></svg>
+        <span class="eyebrow">Pregunta clave</span>
+        <h2 class="section-title">¿Venís a festejar conmigo?</h2>
+        <p class="rsvp-tease-sub">Pensalo bien antes de elegir... aunque ya sabemos la respuesta correcta.</p>
+
+        <div class="escape-arena" id="escapeArena">
+          <button type="button" class="btn-primary-yes" id="btnYes">
+            <span>¡Obvio que voy!</span>
+          </button>
+          <button type="button" class="btn-escape-no" id="btnNo">
+            No puedo ir
+          </button>
+        </div>
+        <p class="escape-status" id="escapeStatus" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Minimalist Heart Divider -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg class="heart-ornament" viewBox="0 0 24 24">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         D. SECCIÓN: REQUISITOS PARA VENIR...
+    =================================================================== -->
+    <section class="section-block" id="requisitos">
+      <div class="section-header">
+        <span class="eyebrow">Lectura obligatoria</span>
+        <h2 class="section-title">Requisitos para venir...</h2>
+        <span class="section-script-accent">dress &amp; attitude</span>
+      </div>
+
+      <div class="editorial-card">
+        <svg class="card-corner-martini" aria-hidden="true"><use href="#espressoMartini" /></svg>
+        <ol class="req-list">
+          <li class="req-item">
+            <span class="req-num">1</span>
+            <p class="req-text">Darlo todo en el outfit</p>
+          </li>
+          <li class="req-item">
+            <span class="req-num">2</span>
+            <p class="req-text">Tener ganas de pasarla bien <strong>(requisito fundamental).</strong></p>
+          </li>
+          <li class="req-item">
+            <span class="req-num">3</span>
+            <p class="req-text">Traer mínimo un lápiz y un pincel (se valora si traen pinturas o acuarelas)</p>
+          </li>
+          <li class="req-item">
+            <span class="req-num">4</span>
+            <p class="req-text">Estar muy cebadas de competitividad <strong>(Tiene que haber sangre)</strong></p>
+          </li>
+          <li class="req-item">
+            <span class="req-num">5</span>
+            <p class="req-text"><strong>HAY QUE BAILAR O MORIR</strong> (el que entendió entendió)</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Satin Ribbon Bow Separator -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg class="satin-bow satin-bow-divider"><use href="#satinBow" /></svg>
+    </div>
+
+    <!-- ===================================================================
+         E. CLÁUSULAS, REQUISITOS VALORADOS Y DECLARACIÓN OFICIAL
+    =================================================================== -->
+    <section class="section-block" id="declaracion">
+      <div class="section-header">
+        <span class="eyebrow">Letra chica del evento</span>
+        <h2 class="section-title">Términos &amp; Condiciones</h2>
+        <span class="section-script-accent">contrato oficial</span>
+      </div>
+
+      <div class="editorial-card-alt">
+        <div class="contract-inner">
+          <!-- Cláusulas -->
+          <div class="clause-group">
+            <h3 class="clause-heading">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#DFC2A0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="13" y2="17"></line>
+              </svg>
+              <span>Cláusulas y condiciones importantes</span>
+            </h3>
+            <ul class="clause-list">
+              <li>La asistencia es voluntaria, la diversión es altamente recomendable.</li>
+              <li>El buen humor es bienvenido, pero no obligatorio.</li>
+              <li>Se aceptan personas con hambre de pizza.</li>
+              <li>Las ganas de torta son consideradas un plus.</li>
+              <li>No se necesita experiencia previa en fiestas.</li>
+            </ul>
+          </div>
+
+          <!-- Requisitos valorados -->
+          <div class="clause-group">
+            <h3 class="clause-heading">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#DFC2A0" aria-hidden="true" style="flex-shrink:0;">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <span>Requisitos no obligatorios, pero altamente valorados</span>
+            </h3>
+            <ul class="clause-list">
+              <li>Saber bailar aunque sea un poquito.</li>
+              <li>Tener un chisme actualizado.</li>
+              <li>Ser experto/a en cantar canciones que no sabés.</li>
+              <li>Tener talento para aparecer en todas las fotos.</li>
+            </ul>
+          </div>
+
+          <!-- Declaración Oficial -->
+          <div class="declaration-box" id="declaracionBox">
+            <h3 class="declaration-title">
+              DECLARACIÓN OFICIAL — ¿ACEPTÁS LOS TÉRMINOS Y CONDICIONES?
+            </h3>
+            <p class="declaration-copy">
+              “Al confirmar tu asistencia, aceptás venir a disfrutar, reírte y formar parte de una noche llena de buenos momentos.”
+            </p>
+            <div class="fun-badge">
+              <span>♡</span>
+              <span>Diversión recomendada al 100%</span>
+              <span>♡</span>
+            </div>
+
+            <div class="signature-wrap">
+              <label for="guestSignature" class="signature-label">Firma del invitado/a:</label>
+              <input
+                type="text"
+                id="guestSignature"
+                class="signature-input"
+                placeholder="Escribí tu nombre o firma acá..."
+                autocomplete="name"
+                maxlength="60"
+              />
+              <p class="signature-hint">Tu firma aparecerá con estilo manuscrito y se incluirá al confirmar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimalist Heart Divider -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg class="heart-ornament" viewBox="0 0 24 24">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         F. FORMULARIO DE CONFIRMACIÓN (RSVP) CONECTADO A WHATSAPP
+         (UBICADO ANTES DE LA PLAYLIST COLABORATIVA)
+    =================================================================== -->
+    <section class="section-block" id="rsvp">
+      <div class="section-header">
+        <span class="eyebrow">Confirmá tu lugar</span>
+        <h2 class="section-title">Confirmación</h2>
+        <span class="section-script-accent">r.s.v.p.</span>
+        <p class="section-subtitle">Completá tus respuestas y enviá tu confirmación directo por WhatsApp.</p>
+      </div>
+
+      <div class="editorial-card">
+        <svg class="satin-bow-corner top-right" aria-hidden="true"><use href="#satinBow" /></svg>
+        <form class="rsvp-form" id="rsvpForm" novalidate>
+          <!-- Nombre -->
+          <div class="form-group">
+            <label for="guestName" class="form-label">Nombre del invitado/a *</label>
+            <input
+              type="text"
+              id="guestName"
+              name="guestName"
+              class="text-input"
+              placeholder="Ej: Sofi Martínez"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <!-- 1. Rol oficial -->
+          <div class="form-group">
+            <span class="form-label"><span class="q-num">1.</span> ¿Cuál es tu rol oficial en esta fiesta?</span>
+            <div class="options-grid" role="radiogroup" aria-label="Rol oficial en la fiesta">
+              <label class="option-card">
+                <input type="radio" name="rol" value="La fotógrafa oficial (la que saca 50 fotos para elegir 1)" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">La fotógrafa oficial (la que saca 50 fotos para elegir 1)</span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="rol" value="La competitiva (si hay juego o desafío, lo gana o muere en el intento)" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">La competitiva (si hay juego o desafío, lo gana o muere en el intento)</span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="rol" value="La que arma el fernet (la bartender designada, proporciones sagradas)" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">La que arma el fernet (la bartender designada, proporciones sagradas)</span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="rol" value="La de los consejos (te escucha todos los dramas y planea la venganza)" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">La de los consejos (te escucha todos los dramas y planea la venganza)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 2. Mood -->
+          <div class="form-group">
+            <span class="form-label"><span class="q-num">2.</span> ¿Con qué mood llegás a mis 18?</span>
+            <div class="options-grid" role="radiogroup" aria-label="Mood con el que llegás">
+              <label class="option-card">
+                <input type="radio" name="mood" value="Arranco tranquila, después vemos" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">Arranco tranquila, después vemos</span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="mood" value="Con la mejor vibra y cero vergüenza" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">Con la mejor vibra y cero vergüenza</span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="mood" value="Me prendo a todo lo que propongan" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">Me prendo a todo lo que propongan</span>
+              </label>
+
+              <label class="option-card">
+                <input type="radio" name="mood" value="Vengo exclusivamente a chusmear y reírme" />
+                <span class="option-radio-ui" aria-hidden="true"></span>
+                <span class="option-text">Vengo exclusivamente a chusmear y reírme</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 3. Tema infaltable -->
+          <div class="form-group">
+            <label for="mustSong" class="form-label">
+              <span class="q-num">3.</span> Un tema que SÍ o SÍ tiene que sonar (si no, te vas):
+            </label>
+            <input
+              type="text"
+              id="mustSong"
+              name="mustSong"
+              class="text-input"
+              placeholder="Ej: Emilia - La_Original.mp3"
+            />
+          </div>
+
+          <!-- 4. Medidor de manija -->
+          <div class="form-group">
+            <label for="manijaSlider" class="form-label">
+              <span class="q-num">4.</span> Del 1 al 10, ¿cuántas ganas tenés de venir?
+            </label>
+            <div class="manija-box">
+              <div class="manija-score-row">
+                <span class="manija-subtitle-tag">Medidor de manija</span>
+                <span class="manija-badge" id="manijaScore">10/10</span>
+              </div>
+              <input
+                type="range"
+                id="manijaSlider"
+                name="manija"
+                class="manija-slider"
+                min="1"
+                max="10"
+                step="1"
+                value="10"
+              />
+              <div class="manija-extremes">
+                <span>Voy por compromiso :)</span>
+                <span>¡QUIERO QUE SEA YA!</span>
+              </div>
+              <div class="manija-phrase" id="manijaPhrase">
+                ¡ESTÁS MÁS MANIJA QUE YO!
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Reto / Consigna de personajes -->
+          <div class="form-group">
+            <span class="form-label">
+              <span class="q-num">5.</span> Reto / Consigna de personajes
+            </span>
+            <p class="form-helper">
+              Escribí <strong>3 personajes, actores/as o cantantes icónicos y muy reconocidos</strong> (no preguntes para qué, confía).
+            </p>
+            <div class="characters-grid">
+              <div class="char-input-wrap">
+                <span class="char-index">1</span>
+                <input type="text" id="char1" class="text-input" placeholder="Personaje / artista icónico #1" />
+              </div>
+              <div class="char-input-wrap">
+                <span class="char-index">2</span>
+                <input type="text" id="char2" class="text-input" placeholder="Personaje / artista icónico #2" />
+              </div>
+              <div class="char-input-wrap">
+                <span class="char-index">3</span>
+                <input type="text" id="char3" class="text-input" placeholder="Personaje / artista icónico #3" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Sync indicator for Official Declaration Signature -->
+          <div class="sig-sync-banner" id="sigSyncBanner">
+            <span id="sigSyncText">Falta tu firma en la Declaración Oficial.</span>
+            <button type="button" class="sig-sync-link" id="goToSignBtn">Ir a firmar ↑</button>
+          </div>
+
+          <!-- Validation message -->
+          <div class="form-feedback" id="formFeedback" role="alert"></div>
+
+          <!-- Confirm Button -->
+          <button type="submit" class="btn-editorial-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2C6.508 2 2.016 6.492 2.016 12.015c0 1.763.46 3.485 1.334 5.002L2 22l5.125-1.344a9.95 9.95 0 0 0 4.906 1.289h.004c5.522 0 10.015-4.492 10.015-10.015A9.96 9.96 0 0 0 19.12 4.86 9.956 9.956 0 0 0 12.031 2zm5.826 14.212c-.246.693-1.434 1.326-1.99 1.41-.508.076-1.168.108-1.884-.118-.434-.138-.99-.322-1.703-.63-2.997-1.294-4.953-4.316-5.103-4.516-.148-.2-1.216-1.617-1.216-3.084 0-1.467.768-2.189 1.041-2.487.272-.298.595-.373.794-.373.198 0 .397.002.57.01.183.009.429-.07.671.512.248.596.843 2.058.918 2.207.074.149.124.323.025.522-.1.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.13.609.174.298.773 1.275 1.66 2.066 1.14 1.017 2.101 1.332 2.399 1.481.298.149.472.124.646-.075.174-.199.744-.869.943-1.167.199-.298.397-.248.67-.149.273.1 1.737.819 2.035.968.298.149.497.224.571.348.075.124.075.72-.171 1.413z"/>
+            </svg>
+            <span>CONFIRMAR</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         G. PLAYLIST COLABORATIVA DE SPOTIFY (DESPUÉS DEL FORMULARIO)
+    =================================================================== -->
+    <section class="section-block" id="playlist">
+      <div class="editorial-card-alt spotify-card">
+        <svg class="card-corner-martini left-side" aria-hidden="true"><use href="#espressoMartini" /></svg>
+        <svg class="card-corner-martini" aria-hidden="true"><use href="#espressoMartini" /></svg>
+
+        <div class="spotify-inner">
+          <div class="spotify-icon-wrap" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 0 1-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.623.623 0 1 1-.277-1.215c3.809-.87 7.076-.496 9.712 1.115a.624.624 0 0 1 .207.857zm1.224-2.722a.78.78 0 0 1-1.072.257c-2.687-1.652-6.785-2.131-9.965-1.166a.78.78 0 0 1-.973-.519.781.781 0 0 1 .519-.972c3.632-1.102 8.147-.568 11.234 1.328a.78.78 0 0 1 .257 1.072zm.105-2.835C14.692 8.95 9.375 8.775 6.297 9.71a.937.937 0 1 1-.543-1.794c3.532-1.072 9.404-.865 13.115 1.338a.937.937 0 0 1-.954 1.613z"/>
+            </svg>
+          </div>
+          <span class="eyebrow">Música de la noche</span>
+          <h2 class="section-title">Playlist Colaborativa</h2>
+          <span class="section-script-accent">soundtrack</span>
+          <p class="spotify-desc">
+            Sumá esos temazos que no pueden faltar para darlo todo en la pista. ¡La música la armamos entre todas!
+          </p>
+          <a
+            id="spotifyPlaylistLink"
+            class="btn-editorial-outline"
+            href="https://open.spotify.com/playlist/6cpQLPGBzdaHPEXZcR5x1q?si=LoHZPxRtTaq_7bINAEXz4w&utm_source=whatsapp&pt=2963d9eec513fbdca6ba374550668839&pi=224PCLTtR8qoB&sci=spotify%3Acard-config%3A4yfikjXdjn5WQL95uI08B7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Abrir Playlist en Spotify</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         H. BUZÓN DE IDEAS (JUSTO ANTES DE "¡TE ESPERO!")
+    =================================================================== -->
+    <section class="section-block" id="buzon-ideas">
+      <div class="editorial-card ideas-card">
+        <svg class="satin-bow-corner top-left" aria-hidden="true"><use href="#satinBow" /></svg>
+        <div class="ideas-inner">
+          <span class="eyebrow">Aportes creativos</span>
+          <h2 class="section-title">Buzón de Ideas</h2>
+          <span class="section-script-accent">¿Tenés alguna idea para la fiesta?</span>
+          <p class="ideas-desc">
+            Juegos, tragos, comidas, desafíos o cualquier locura que se te ocurra para que sea una noche inolvidable. ¡Todo suma!
+          </p>
+
+          <form class="ideas-form" id="ideasForm" novalidate>
+            <div class="form-group">
+              <label for="ideaAuthor" class="form-label" style="font-size: 1.14rem;">Tu nombre (opcional)</label>
+              <input
+                type="text"
+                id="ideaAuthor"
+                class="text-input"
+                placeholder="Ej: Cami (si ya completaste el RSVP, podés dejarlo vacío)"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="ideaText" class="form-label" style="font-size: 1.14rem;">Tu sugerencia para los 18 *</label>
+              <textarea
+                id="ideaText"
+                class="text-area"
+                placeholder="Ej: ¡Hagamos torneo de karaoke, barra de tragos o un juego sorpresa!"
+                maxlength="500"
+              ></textarea>
+            </div>
+
+            <div class="form-feedback" id="ideaFeedback" role="alert"></div>
+
+            <button type="submit" class="btn-editorial-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2C6.508 2 2.016 6.492 2.016 12.015c0 1.763.46 3.485 1.334 5.002L2 22l5.125-1.344a9.95 9.95 0 0 0 4.906 1.289h.004c5.522 0 10.015-4.492 10.015-10.015A9.96 9.96 0 0 0 19.12 4.86 9.956 9.956 0 0 0 12.031 2zm5.826 14.212c-.246.693-1.434 1.326-1.99 1.41-.508.076-1.168.108-1.884-.118-.434-.138-.99-.322-1.703-.63-2.997-1.294-4.953-4.316-5.103-4.516-.148-.2-1.216-1.617-1.216-3.084 0-1.467.768-2.189 1.041-2.487.272-.298.595-.373.794-.373.198 0 .397.002.57.01.183.009.429-.07.671.512.248.596.843 2.058.918 2.207.074.149.124.323.025.522-.1.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.13.609.174.298.773 1.275 1.66 2.066 1.14 1.017 2.101 1.332 2.399 1.481.298.149.472.124.646-.075.174-.199.744-.869.943-1.167.199-.298.397-.248.67-.149.273.1 1.737.819 2.035.968.298.149.497.224.571.348.075.124.075.72-.171 1.413z"/>
+              </svg>
+              <span>Enviar idea</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         I. CIERRE
+    =================================================================== -->
+    <footer class="closing-section section-block">
+      <div class="closing-visual-row" aria-hidden="true">
+        <svg class="closing-martini left"><use href="#espressoMartini" /></svg>
+        <svg class="satin-bow satin-bow-divider" style="margin: 0;"><use href="#satinBow" /></svg>
+        <svg class="closing-martini right"><use href="#espressoMartini" /></svg>
+      </div>
+
+      <p class="closing-phrase">¡Te espero!</p>
+      <p class="closing-sub">
+        <span>MAIKA</span>
+        <span class="v-sep" aria-hidden="true"></span>
+        <span>MIS 18</span>
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    /* =====================================================================
+       CONFIGURACIÓN FÁCIL DE EDITAR
+       Cambiá únicamente estos valores para actualizar fecha, hora o WhatsApp
+    ===================================================================== */
+    const EVENT_CONFIG = {
+      // Texto visible de la fecha en el Ticket (Boarding Pass)
+      dateDisplay: "Sábado 16 de Enero",
+
+      // Fecha en formato editorial para la barra superior (MES | DÍA | HORA)
+      metaMonth: "ENE",
+      metaDay: "16",
+      metaHour: "21:00 HS",
+
+      // Fecha y hora objetivo para la Cuenta Regresiva (formato ISO con zona horaria Argentina -03:00)
+      targetDateISO: "2027-01-16T21:00:00-03:00",
+
+      // Hora y dirección visibles en el Ticket
+      timeDisplay: "21:00 hrs",
+      addressDisplay: "Luis Dávila 763 (Llavallol)",
+
+      // Número de WhatsApp destino (código país + área + número, sin '+' ni espacios)
+      whatsappNumber: "5491166298245",
+
+      // Link exacto de la Playlist Colaborativa de Spotify
+      spotifyUrl: "https://open.spotify.com/playlist/6cpQLPGBzdaHPEXZcR5x1q?si=LoHZPxRtTaq_7bINAEXz4w&utm_source=whatsapp&pt=2963d9eec513fbdca6ba374550668839&pi=224PCLTtR8qoB&sci=spotify%3Acard-config%3A4yfikjXdjn5WQL95uI08B7"
+    };
+
+    /* =====================================================================
+       1. APLICAR CONFIGURACIÓN AL TICKET, BARRA EDITORIAL Y LINKS
+    ===================================================================== */
+    document.getElementById("metaMonth").textContent = EVENT_CONFIG.metaMonth;
+    document.getElementById("metaDay").textContent = EVENT_CONFIG.metaDay;
+    document.getElementById("metaHour").textContent = EVENT_CONFIG.metaHour;
+    document.getElementById("ticketDateDisplay").textContent = EVENT_CONFIG.dateDisplay;
+    document.getElementById("ticketTimeDisplay").textContent = EVENT_CONFIG.timeDisplay;
+    document.getElementById("ticketAddressDisplay").textContent = EVENT_CONFIG.addressDisplay;
+    document.getElementById("spotifyPlaylistLink").href = EVENT_CONFIG.spotifyUrl;
+
+    /* =====================================================================
+       2. CUENTA REGRESIVA EN VIVO
+    ===================================================================== */
+    (function initCountdown() {
+      const targetTime = new Date(EVENT_CONFIG.targetDateISO).getTime();
+      const elDays = document.getElementById("cdDays");
+      const elHours = document.getElementById("cdHours");
+      const elMinutes = document.getElementById("cdMinutes");
+      const elSeconds = document.getElementById("cdSeconds");
+      const elDone = document.getElementById("countdownDoneMsg");
+
+      const pad = (n) => String(Math.max(0, n)).padStart(2, "0");
+
+      function update() {
+        const diff = targetTime - Date.now();
+        if (Number.isNaN(targetTime) || diff <= 0) {
+          elDays.textContent = "00";
+          elHours.textContent = "00";
+          elMinutes.textContent = "00";
+          elSeconds.textContent = "00";
+          elDone.style.display = "block";
+          return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        elDays.textContent = pad(days);
+        elHours.textContent = pad(hours);
+        elMinutes.textContent = pad(minutes);
+        elSeconds.textContent = pad(seconds);
+      }
+
+      update();
+      setInterval(update, 1000);
+    })();
+
+    /* =====================================================================
+       3. BOTÓN INTERACTIVO ("NO PUEDO IR" QUE SE ESCAPA)
+    ===================================================================== */
+    (function initEscapeButton() {
+      const arena = document.getElementById("escapeArena");
+      const btnYes = document.getElementById("btnYes");
+      const btnNo = document.getElementById("btnNo");
+      const status = document.getElementById("escapeStatus");
+
+      const funnyPhrases = [
+        "¿Segurx?",
+        "Error, intentá de nuevo",
+        "No es una opción",
+        "Probá el otro botón",
+        "¡Ni lo intentes!",
+        "Te lo prohíbo oficialmente",
+        "Ese botón no anda",
+        "¡Dale que va a estar épico!"
+      ];
+
+      let dodgeCount = 0;
+
+      // Smooth scroll al formulario RSVP
+      btnYes.addEventListener("click", () => {
+        document.getElementById("rsvp").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      function moveNoButton(event) {
+        if (event) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+
+        const nextPhrase = funnyPhrases[dodgeCount % funnyPhrases.length];
+        btnNo.textContent = nextPhrase;
+        dodgeCount += 1;
+
+        if (!btnNo.classList.contains("is-escaping")) {
+          btnNo.classList.add("is-escaping");
+        }
+
+        const arenaRect = arena.getBoundingClientRect();
+        const yesRect = btnYes.getBoundingClientRect();
+        const btnW = btnNo.offsetWidth;
+        const btnH = btnNo.offsetHeight;
+        const padding = 12;
+
+        const maxX = Math.max(padding, arenaRect.width - btnW - padding);
+        const maxY = Math.max(padding, arenaRect.height - btnH - padding);
+
+        const yesRel = {
+          left: yesRect.left - arenaRect.left - 10,
+          right: yesRect.right - arenaRect.left + 10,
+          top: yesRect.top - arenaRect.top - 10,
+          bottom: yesRect.bottom - arenaRect.top + 10
+        };
+
+        let chosenX = padding;
+        let chosenY = padding;
+
+        for (let attempt = 0; attempt < 25; attempt++) {
+          const rx = padding + Math.random() * (maxX - padding);
+          const ry = padding + Math.random() * (maxY - padding);
+
+          const overlapsYes =
+            rx < yesRel.right &&
+            rx + btnW > yesRel.left &&
+            ry < yesRel.bottom &&
+            ry + btnH > yesRel.top;
+
+          chosenX = rx;
+          chosenY = ry;
+          if (!overlapsYes) break;
+        }
+
+        btnNo.style.left = `${chosenX}px`;
+        btnNo.style.top = `${chosenY}px`;
+
+        if (dodgeCount === 1) {
+          status.textContent = "Mmm... ese botón parece tener vida propia.";
+        } else if (dodgeCount === 3) {
+          status.textContent = "Dato de color: nadie logró apretarlo todavía.";
+        } else if (dodgeCount >= 5) {
+          status.textContent = "Ya rendite y tocá «¡Obvio que voy!»";
+        }
+      }
+
+      btnNo.addEventListener("mouseenter", moveNoButton);
+      btnNo.addEventListener("touchstart", moveNoButton, { passive: false });
+      btnNo.addEventListener("click", moveNoButton);
+    })();
+
+    /* =====================================================================
+       4. MEDIDOR DE MANIJA (SLIDER 1 AL 10)
+    ===================================================================== */
+    const MANIJA_PHRASES = {
+      1: "¿Venís solo por la pizza? Igual te banco.",
+      2: "Arrancamos tímidxs, pero allá te activás.",
+      3: "Un poquito de previa y ya estamos.",
+      4: "Vení tranquila que la noche te convence.",
+      5: "Mitad chill, mitad fiesta. Buen equilibrio.",
+      6: "Ya estás armando el outfit mentalmente.",
+      7: "Se nota que venís con toda la buena onda.",
+      8: "¡A nada de estar contando los minutos!",
+      9: "¡Nivel de manija peligrosamente alto!",
+      10: "¡ESTÁS MÁS MANIJA QUE YO!"
+    };
+
+    const manijaSlider = document.getElementById("manijaSlider");
+    const manijaScore = document.getElementById("manijaScore");
+    const manijaPhrase = document.getElementById("manijaPhrase");
+
+    function updateManija() {
+      const val = Number(manijaSlider.value);
+      manijaScore.textContent = `${val}/10`;
+      manijaPhrase.textContent = MANIJA_PHRASES[val] || "";
+
+      const pct = ((val - 1) / 9) * 100;
+      manijaSlider.style.background = `linear-gradient(90deg, #C8A988 0%, #F2E2CE ${pct}%, rgba(200, 169, 136, 0.2) ${pct}%)`;
+    }
+
+    manijaSlider.addEventListener("input", updateManija);
+    updateManija();
+
+    /* =====================================================================
+       5. SINCRONIZACIÓN DE FIRMA & FORMULARIO RSVP -> WHATSAPP
+    ===================================================================== */
+    const guestSignature = document.getElementById("guestSignature");
+    const guestName = document.getElementById("guestName");
+    const sigSyncBanner = document.getElementById("sigSyncBanner");
+    const sigSyncText = document.getElementById("sigSyncText");
+    const goToSignBtn = document.getElementById("goToSignBtn");
+    const formFeedback = document.getElementById("formFeedback");
+    const rsvpForm = document.getElementById("rsvpForm");
+
+    function updateSignatureBanner() {
+      const sig = guestSignature.value.trim();
+      if (sig) {
+        sigSyncBanner.classList.add("is-signed");
+        sigSyncText.textContent = `Declaración Oficial firmada como «${sig}».`;
+        goToSignBtn.textContent = "Editar firma";
+        guestSignature.classList.remove("has-error");
+      } else {
+        sigSyncBanner.classList.remove("is-signed");
+        sigSyncText.textContent = "Falta tu firma en la Declaración Oficial.";
+        goToSignBtn.textContent = "Ir a firmar ↑";
+      }
+    }
+
+    guestSignature.addEventListener("input", () => {
+      updateSignatureBanner();
+      formFeedback.classList.remove("is-visible");
+    });
+
+    guestName.addEventListener("input", () => {
+      guestName.classList.remove("has-error");
+      formFeedback.classList.remove("is-visible");
+    });
+
+    goToSignBtn.addEventListener("click", () => {
+      document.getElementById("declaracionBox").scrollIntoView({ behavior: "smooth", block: "center" });
+      setTimeout(() => guestSignature.focus(), 450);
+    });
+
+    rsvpForm.addEventListener("change", (event) => {
+      if (event.target && event.target.type === "radio") {
+        const groupName = event.target.name;
+        const radios = rsvpForm.querySelectorAll(`input[name="${groupName}"]`);
+        radios.forEach((radio) => {
+          const card = radio.closest(".option-card");
+          if (card) card.classList.toggle("is-selected", radio.checked);
+        });
+      }
+    });
+
+    rsvpForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = guestName.value.trim();
+      const signature = guestSignature.value.trim();
+      const missing = [];
+
+      guestName.classList.remove("has-error");
+      guestSignature.classList.remove("has-error");
+
+      if (!name) {
+        missing.push("tu nombre");
+        guestName.classList.add("has-error");
+      }
+      if (!signature) {
+        missing.push("tu firma en la Declaración Oficial");
+        guestSignature.classList.add("has-error");
+      }
+
+      if (missing.length > 0) {
+        formFeedback.textContent = `Antes de confirmar, por favor completá ${missing.join(" y ")}.`;
+        formFeedback.classList.add("is-visible");
+
+        if (!name) {
+          guestName.scrollIntoView({ behavior: "smooth", block: "center" });
+          setTimeout(() => guestName.focus(), 350);
+        } else {
+          document.getElementById("declaracionBox").scrollIntoView({ behavior: "smooth", block: "center" });
+          setTimeout(() => guestSignature.focus(), 450);
+        }
+        return;
+      }
+
+      formFeedback.classList.remove("is-visible");
+
+      const rolChecked = rsvpForm.querySelector('input[name="rol"]:checked');
+      const moodChecked = rsvpForm.querySelector('input[name="mood"]:checked');
+      const selectedRol = rolChecked ? rolChecked.value : "Sin especificar (sorpresa)";
+      const selectedMood = moodChecked ? moodChecked.value : "Sin especificar";
+      const song = document.getElementById("mustSong").value.trim() || "Lo que suene, yo bailo igual";
+      const manijaVal = Number(manijaSlider.value);
+      const manijaText = MANIJA_PHRASES[manijaVal] || "";
+
+      const characters = [
+        document.getElementById("char1").value.trim(),
+        document.getElementById("char2").value.trim(),
+        document.getElementById("char3").value.trim()
+      ].filter(Boolean);
+
+      const charactersBlock =
+        characters.length > 0
+          ? characters.map((c, idx) => `   ${idx + 1}. ${c}`).join("\n")
+          : "   (Pendiente de elegir)";
+
+      const messageLines = [
+        "✨ *CONFIRMACIÓN — MIS 18 MAIKA* ✨",
+        "",
+        `🤎 *Invitado/a:* ${name}`,
+        `✍️ *Declaración Oficial firmada por:* ${signature}`,
+        "",
+        `🎭 *Rol oficial en la fiesta:*`,
+        `   ${selectedRol}`,
+        "",
+        `🪩 *Mood con el que llego:*`,
+        `   ${selectedMood}`,
+        "",
+        `🎶 *Tema que SÍ o SÍ tiene que sonar:*`,
+        `   ${song}`,
+        "",
+        `🔥 *Medidor de manija:* ${manijaVal}/10`,
+        `   (${manijaText})`,
+        "",
+        `⭐ *Mis 3 personajes / artistas icónicos:*`,
+        charactersBlock,
+        "",
+        "¡Nos vemos a las 21:00 hrs para festejar! 🥂✨"
+      ];
+
+      const whatsappUrl = `https://wa.me/${EVENT_CONFIG.whatsappNumber}?text=${encodeURIComponent(messageLines.join("\n"))}`;
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    });
+
+    /* =====================================================================
+       6. BUZÓN DE IDEAS -> WHATSAPP
+    ===================================================================== */
+    const ideasForm = document.getElementById("ideasForm");
+    const ideaAuthor = document.getElementById("ideaAuthor");
+    const ideaText = document.getElementById("ideaText");
+    const ideaFeedback = document.getElementById("ideaFeedback");
+
+    ideaText.addEventListener("input", () => {
+      ideaText.classList.remove("has-error");
+      ideaFeedback.classList.remove("is-visible");
+    });
+
+    ideasForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const suggestion = ideaText.value.trim();
+      if (!suggestion) {
+        ideaText.classList.add("has-error");
+        ideaFeedback.textContent = "Escribí tu idea o sugerencia antes de enviarla.";
+        ideaFeedback.classList.add("is-visible");
+        ideaText.focus();
+        return;
+      }
+
+      ideaFeedback.classList.remove("is-visible");
+      const author = ideaAuthor.value.trim() || guestName.value.trim() || "Un/a invitado/a";
+
+      const ideaLines = [
+        "💡 *IDEA PARA TUS 18 — MAIKA* 🍸✨",
+        "",
+        `🤎 *De parte de:* ${author}`,
+        `📝 *Mi idea / sugerencia:*`,
+        `   ${suggestion}`,
+        "",
+        "¡La tiré, vos fijate! 🥂"
+      ];
+
+      const whatsappUrl = `https://wa.me/${EVENT_CONFIG.whatsappNumber}?text=${encodeURIComponent(ideaLines.join("\n"))}`;
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    });
+
+    /* =====================================================================
+       7. REVEAL AL HACER SCROLL (PROGRESIVO Y A PRUEBA DE FALLOS)
+    ===================================================================== */
+    (function initScrollReveal() {
+      const blocks = Array.from(document.querySelectorAll(".section-block"));
+      if (!("IntersectionObserver" in window)) return;
+
+      const belowFold = blocks.filter((b) => b.getBoundingClientRect().top > window.innerHeight * 0.98);
+      belowFold.forEach((b) => b.classList.add("reveal-pending"));
+
+      const reveal = (el) => {
+        el.classList.add("is-visible");
+      };
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              reveal(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.02, rootMargin: "0px 0px 40px 0px" }
+      );
+
+      belowFold.forEach((b) => observer.observe(b));
+    })();
+
+    /* =====================================================================
+       8. PARTÍCULAS SUTILES DE POLVO CHAMPAGNE
+    ===================================================================== */
+    (function initGoldDust() {
+      const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (prefersReduced) return;
+
+      const canvas = document.getElementById("goldDustCanvas");
+      const ctx = canvas.getContext("2d");
+      let width = 0;
+      let height = 0;
+      let particles = [];
+
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        const count = Math.min(28, Math.max(14, Math.floor((width * height) / 44000)));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: Math.random() * 1.4 + 0.5,
+          vy: -(Math.random() * 0.18 + 0.05),
+          vx: (Math.random() - 0.5) * 0.12,
+          phase: Math.random() * Math.PI * 2,
+          speed: Math.random() * 0.015 + 0.007
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        for (const p of particles) {
+          p.y += p.vy;
+          p.x += p.vx;
+          p.phase += p.speed;
+
+          if (p.y < -10) {
+            p.y = height + 10;
+            p.x = Math.random() * width;
+          }
+          if (p.x < -10) p.x = width + 10;
+          if (p.x > width + 10) p.x = -10;
+
+          const alpha = 0.16 + 0.36 * (0.5 + 0.5 * Math.sin(p.phase));
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(223, 194, 160, ${alpha.toFixed(3)})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(draw);
+      }
+
+      resize();
+      window.addEventListener("resize", resize);
+      requestAnimationFrame(draw);
+    })();
+  </script>
+</body>
+</html>
